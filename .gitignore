@@ -1,0 +1,10 @@
+# Sekrety i pliki tymczasowe
+.env
+.env.*
+!.env.example
+!.env.demonstracyjny
+*.pem
+*.key
+*.p12
+*.pfx
+tmp/
